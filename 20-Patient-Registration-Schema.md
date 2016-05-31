@@ -4,8 +4,8 @@
 
 A company consists of one or more divisions. In P12 division was a two digit number.
 
-**First name:** Patient first name. ###### H6
+**First name:** Patient first name. 
 
 **Middle name:** Patient Middle name.
 
-**Last name:** Patient last name. **Mandatory**
+**Last name:** Patient last name. *Mandatory*
