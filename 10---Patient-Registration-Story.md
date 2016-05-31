@@ -1,1 +1,3 @@
 ##Patient Registration Story:
+
+Medical records are the keystone to the healthcare profession; however, these records are not utilized to their fullest potential. Often records are inaccurate, misplaced, and /or duplicated unnecessarily. In a world which recognizes the improvement of data digitization and networking as a constructive force which often increases efficiency while lowering costs; it is our view that medical records networking could only benefit the quality of healthcare offered in the Europe.
